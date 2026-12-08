@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Run 3D",
+  "description": "Jogo de corrida infinita em 3D com personagem personalizado sem fundo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
